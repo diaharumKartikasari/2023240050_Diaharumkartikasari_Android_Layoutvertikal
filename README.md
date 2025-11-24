@@ -1,0 +1,2 @@
+# 2023240050_Diaharumkartikasari_Android_Layoutvertikal
+mencoba membuat layout vertikal menggunakan aplikasi ini 
